@@ -1,75 +1,235 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>La Libreria</title>
+        <style>
+    body {
+      margin: 0;
+      padding: 0;
+      /* La imagen de fondo */
+      background-image: url('');
+      background-size: cover;        /* Hace que la imagen cubra todo el fondo */
+      background-position: center;   /* Centra la imagen */
+      background-repeat: no-repeat;   /* Evita que se repita */
+    }
+    .contenido {
+      color: white;
+      text-align: center;
+      padding: 50px;
+    }
+  </style>
+        <title>La Libreria</title>
+        <style>
+                body {
+                        background-color: rgba(226, 154, 241, 0.514);
+                        color: rgb(0, 9, 12);
+                        font-family: Georgia, 'rainbow children', Times, serif;
+                        margin: 0;
+                        padding: 0;
+                }
+
+                h1 {
+                        text-align: center;
+                }
+
+                h2 {
+                        text-align: center;
+                }
+
+                p {
+                        text-align: center;
+                }
+
+                header {
+                        text-align: center;
+                }
+
+                section {
+                        text-align: center;
+                }
+
+                ul {
+
+                        text-align: center;
+                }
+        </style>
 </head>
+
 <body>
+<div class="contenido"></div>
+        <header>
 
-    <header>
-        <h1>Mundos de papel📚</h1>
-        <nav>
-            <a href="#inicio">Inicio</a> | 
-            <a href="#libros recomenadados">Libros</a>
-        </nav>
-    </header>
 
-    <main>
-        <section id="inicio">
-            <h2>¡Bienvenido!</h2>
-            <p>Esta es mi libreria <strong>MUNDOS DE PAPEL</strong>"Tu aventura comienza en cada pagina"</p>
-        <img src="libreria.png" alt="Imagen de una libreria" width="300"
-        </section>
-        <section id="libros recomenadados">
-            <h2>Libros Recomendados 2025</h2>
-           
-            <img src="libro.jpg" alt="Imagen de una libreria" width="300">
-   
-            <ul>
-                <li>En Agosto nos Vemos (Gabriel Garcia Marquez)</li>
-                <li>Bajo un Cielo Blanco (Elizabeth Kolbert)</li>
-                <li>Un Lugar Soleado para Gente Sombria (Mariana Enriquez)</li>
-                <li>Sacrificios Humanos ( Maria Fernanda Ampuero)</li>
-                <li>Cuando Mi Cuerpo Dejo de ser Mi Casa ( Emma Sepúlveda)</li>
-            </ul>
+                <h1>Mundos de papel📚</h1>
 
-        <section id="categorias">
-            <h2>Categorías</h2>
-             <img src="med.png" alt="Imagen de una libreria" width="250">
-            <ul>
-                <li>Ficcion/no ficcion</li>
-                <li>Infantil y juvenil</li>
-                <li>Historia</li>
-                <li>Cocina</li>
-            </ul>
-            
-        <ul>
-             <section id="libros recomenadados">
-            <h2>Libros Recomendados Ficcion/no Ficcion</h2>
-            
-            <ul>
-                <li>Harry Potter (de J.K. Rowling)</li>
-                <li>El Señor de los Anillos (J.R.R. Tolkien)</li>
-                <li>El Alquimista (de Paulo Coelho)</li>
-                <li>Los ejércitos de la noche. La Historia como una Novela. La Novela como Historia (1969, E), de (Norman Mailer)</li>
-                <li>Lecciones de la Historia (1968, E), de Will y Ariel Durant)</li>
-            </ul>
-                 <section id="libros recomenadados">
-            <h2>Libros Recomendados Infantil/Juvenil</h2>
-            <ul>
-                <li>Matilda (Roald Dahl)</li>
-                <li>El Mounstro de Colores ( Anna Llenas )</li>
-                <li>El Principito ( Antoine de Saint-Exupéry )</li>
-                <li>El Lobo y La Serpiente ( Rebecca Robinson )</li>
-                <li>Llamalo como Quieras ( Alisia DeRogatis )</li>
-            </ul>
-                 
-            <h1>> <em> <strong> <a href="https://wa.link/zjdg9q">¡pide tu libro ya!</a></strong></em></h1>
+                <nav>
+                        <a href="#inicio">Inicio</a> |
+                        <a href="#libros recomenadados">Libros</a>
+                        <button onclick="window.location.href= ' login.html'">login</button>
+                        <style>
+                                .buttonc {
+                                        background-color: rgb(98, 43, 226);
+                                }
 
-    </main>
+                                button:hover {
+                                        background: rgb(0, 162, 255);
+                                }
+                        </style>
+                </nav>
+                <style>
+                        table {
+                                width: 60%;
+                                margin: auto;
+                                border-collapse: collapse;
+                                text-align: center;
+                </style>
 
-    <footer>
-        <p>© Derechos Reservados al Autor</p>
-    </footer>
+        </header>
+
+        <main>
+                <section id="inicio">
+                        <h2>¡Bienvenido!</h2>
+                        <p>Esta es mi libreria <strong>MUNDOS DE PAPEL</strong>"Tu aventura comienza en cada pagina"</p>
+                        <img src="libreria.png" alt="Imagen de una libreria" width="300" </section>
+                        <section id="libros recomenadados">
+                                <h2>Libros Recomendados 2025</h2>
+
+                                <img src="libro.jpg" alt="Imagen de una libreria" width="300" style="border: 10px solid  rgb(201, 131, 233);">
+                                
+
+
+
+
+                                <ul>
+                                        <li>En Agosto nos Vemos (Gabriel Garcia Marquez)</li>
+                                        <li>Bajo un Cielo Blanco (Elizabeth Kolbert)</li>
+                                        <li>Un Lugar Soleado para Gente Sombria (Mariana Enriquez)</li>
+                                        <li>Sacrificios Humanos ( Maria Fernanda Ampuero)</li>
+                                        <li>Cuando Mi Cuerpo Dejo de ser Mi Casa ( Emma Sepúlveda)</li>
+                                </ul>
+
+                                <section id="categorias">
+                                        <h2>Categorías</h2>
+                                        <img src="med.png" alt="Imagen de una libreria" width="250" style="border: 10px solid  rgb(230, 131, 233);">
+                                        <ul>
+                                                <li>Ficcion/no ficcion</li>
+                                                <li>Infantil y juvenil</li>
+                                                <li>Historia</li>
+                                                <li>Cocina</li>
+                                        </ul>
+
+                                        <ul>
+                                                <section id="libros recomenadados">
+                                                        <h2>Libros Recomendados Ficcion/no Ficcion</h2>
+
+                                                        <ul>
+                                                                <li>Harry Potter (de J.K. Rowling)</li>
+                                                                <li>El Señor de los Anillos (J.R.R. Tolkien)</li>
+                                                                <li>El Alquimista (de Paulo Coelho)</li>
+                                                                <li>Los ejércitos de la noche. La Historia como una
+                                                                        Novela. La Novela como Historia
+                                                                        (1969, E), de (Norman Mailer)</li>
+                                                                <li>Lecciones de la Historia (1968, E), de Will y Ariel
+                                                                        Durant)</li>
+                                                        </ul>
+                                                        <section id="libros recomenadados">
+                                                                <h2>Libros Recomendados Infantil/Juvenil</h2>
+                                                                <ul>
+                                                                        <li>Matilda (Roald Dahl)</li>
+                                                                        <li>El Mounstro de Colores ( Anna Llenas )</li>
+                                                                        <li>El Principito ( Antoine de Saint-Exupéry )
+                                                                        </li>
+                                                                        <li>El Lobo y La Serpiente ( Rebecca Robinson )
+                                                                        </li>
+                                                                        <li>Llamalo como Quieras ( Alisia DeRogatis )
+                                                                        </li>
+                                                                </ul>
+                                                                <table border="1">
+                                                                        <thead>
+                                                                                <tr>
+                                                                                        <th>DIAS</th>
+                                                                                        <th>
+                                                                                                <H1>HORARIO DE ATENCION
+                                                                                                </H1>
+                                                                                        </th>
+                                                                                <tr>
+                                                                                        <th>Lunes</th>
+                                                                                        <td>8:00-4:00</td>
+                                                                                <tr>
+                                                                                        <th>Martes</th>
+                                                                                        <td>8:00-4:00</td>
+                                                                                <tr>
+                                                                                        <th>Miércoles</th>
+                                                                                        <td>9:30-6:00</td>
+                                                                                <tr>
+                                                                                   <th>Jueves</th>
+                                                                                        <td>8:00-5:00</td>
+                                                                                <tr>
+                                                                                        <th>Viernes</th>
+                                                                                        <td>1:00-5:00</td>
+                                                                                </tr>
+                                                                        </thead>
+                                                                        <tbody>
+                                                                </table>
+
+
+
+
+
+
+
+
+
+                                                                </table>
+
+
+        </main>
+        <table>
+                <table border="1">
+                        <thead>
+                                <tr>
+                                        <th>LIBROS MAS VENDIDOS</th>
+
+                                        <th>AUTOR</th>
+                                        <th>GENERO</th>
+                                        <th>PRECIO</th>
+                                </tr>
+                                <th>EL ALQUIMISTA</th>
+                                <td>Paulo Coelho</td>
+                                <td>Novela</td>
+                                <td>$ 14.000</td>
+                                <tr>
+                                        <th>El Hombre Mas Rico de Babilonia</th>
+                                        <td>George Clason</td>
+                                        <td>Libro de AutoAyuda</td>
+                                        <td>$ 20.000</td>
+                                </tr>
+                                <th>Mision En Paris</th>
+                                <td>Arturo Perez Reverte</td>
+                                <td>Novela</td>
+                                <td>$ 72.000</td>
+                                <tr>
+                                        <th>Piensalo Otra Vez</th>
+                                        <td>Adam Grant</td>
+                                        <td>Psicologia</td>
+                                        <td>$ 92.000</td>
+                                <tr>
+                                        <th>El Principito</th>
+                                        <td>Antoine de Saint-Exupéry</td>
+                                        <td>Infantil</td>
+                                        <td>$ 52.000</td>
+                                </tr>
+                        </thead>
+                        <tbody>
+                </table>
+
+        </table>
+        <h1>> <em> <strong> <a href="https://wa.link/zjdg9q">¡pide tu libro
+                                        ya!</a></strong></em></h1>
+        <footer>
+                <p>© Derechos Reservados al Autor</p>
+        </footer>
 
 </body>
-</html>
+
+</html>>
