@@ -1,25 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulario de Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: rgb(0, 9, 12);
+            background-image: url('Captura1.PNG');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        
+
+        form {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            margin: 80px auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        form input[type="text"],
+        form input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #6a11cb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            font-size: 1rem;
+        }
+
+        form button:hover {
+            background-color: #2575fc;
+        }
+
+        body > button {
+            display: block;
+            margin: 20px auto 0 auto;
+            padding: 10px 20px;
+            background-color: #f39c12;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            font-size: 1rem;
+        }
+
+        body > button:hover {
+            background-color: #e67e22;
+        }
+    </style>
 </head>
 <body>
-    <!-- Ejemplo de como se realiza un formulario de login --> 
-<form><!--Siempre iniciamos con la etiqueta form-->
-    <p><!--Creamos una linea de parrafo-->
-      <label fot="Identificacion">Tu Identificacion:</label><!--Creamos el label que ira antes de la caja de texto-->
-      <input type="text" id="Identificacion" name="identificacion"name="identificacion"><!--Crea la caja de texto-->
-      
-    </p><!--Cerramos el parrafo-->
-    <p><!--Abrimos otro parrafo-->
-      <label for="password"> Tu contraseña:</label><!--Creamos el label o titulo tu contraseña-->
-      <input type="password"id="password" name="password"><!--Creamos la caja para digitar la contraseña-->
-    </p><!--Cerramos el parrafo-->
-   <p><!--Creamos otro parrafo para incorporar el boton-->
-     <button type="submit">Ingresar/login</button><!--Creamos el boton y el nombre del boton-->
-  </form><!--Finalmentecerramos el formulario-->
- <button onclick="window.location.href= ' index.html'">regresar</button>
+    <form>
+        <div>
+            <label for="identificacion">Tu Identificación:</label>
+            <input type="text" id="identificacion" name="identificacion" autocomplete="off" />
+        </div>
+        <div>
+            <label for="password">Tu Contraseña:</label>
+            <input type="password" id="password" name="password" autocomplete="off" />
+        </div>
+        <div>
+            <button type="submit">Ingresar / Login</button>
+        </div>
+    </form>
+    <button onclick="window.location.href='index.html'">Regresar</button>
 </body>
 </html>

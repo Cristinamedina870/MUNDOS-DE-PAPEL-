@@ -1,0 +1,114 @@
+<style>
+  /* ===== Estilos generales del formulario ===== */
+  #formulario {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 25px 30px;
+    background-color:antiquewhite;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    animation: aparecer 0.6s ease;
+  }
+
+  /* Animación suave al cargar */
+  @keyframes aparecer {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  #formulario h2 {
+    text-align: center;
+    color: #a0522d;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+  }
+
+  /* ===== Etiquetas ===== */
+  #formulario label {
+    font-weight: 600;
+    color: #4b2e05;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  /* ===== Campos de entrada ===== */
+  #formulario input[type="text"],
+  #formulario input[type="email"],
+  #formulario input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1bfa7;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+  }
+
+  #formulario input:focus {
+    border-color: #c17b33;
+    box-shadow: 0 0 6px rgba(193, 123, 51, 0.3);
+    outline: none;
+  }
+
+  /* ===== Botón ===== */
+  #formulario button {
+    width: 100%;
+    background-color: #c17b33;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+  }
+
+  #formulario button:hover {
+    background-color: #a15f23;
+    transform: scale(1.03);
+  }
+
+  #formulario button:active {
+    background-color: #7c4415;
+  }
+
+  /* ===== Espaciado entre campos ===== */
+  #formulario form > * {
+    margin-bottom: 15px;
+  }
+
+  /* ===== Responsivo ===== */
+  @media (max-width: 500px) {
+    #formulario {
+      margin: 30px 15px;
+      padding: 20px;
+    }
+  }
+</style>
+
+<section id="formulario">
+  <h2>Solicita tu libro</h2>
+  <form action="/solicitar-cotizacion" method="post" target="_blank">
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo">
+
+    <label for="email">Correo electrónico:</label>
+    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com">
+
+    <label for="telefono">Teléfono:</label>
+    <input type="tel" id="telefono" name="telefono" placeholder="+57 300 123 4567">
+
+    <label for="producto">Libro:</label>
+    <input type="text" id="producto" name="producto" placeholder="Ejemplo: Cien años de soledad">
+
+    <button type="submit">Enviar solicitud</button>
+  </form>
+</section>
