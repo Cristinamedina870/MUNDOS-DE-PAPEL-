@@ -113,6 +113,30 @@
         li {
             margin: 5px 0;
         }
+
+        /* Carrusel */
+        .carrusel-container {
+            position: relative;
+            width: 80%;
+            max-width: 500px;
+            margin: 20px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .carrusel-slide {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .carrusel-slide img {
+            width: 50%;
+            max-width: 50%;
+            display: block;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
     </style>
 </head>
 
@@ -132,6 +156,14 @@
             <h2>¡Bienvenidos!</h2>
             <p>Esta es mi librería <strong>MUNDOS DE PAPEL</strong> — "Tu aventura comienza en cada página"</p>
             <img src="libreria.png" alt="Interior de una librería con estanterías llenas de libros" width="300">
+
+            <div class="carrusel-container">
+                <div class="carrusel-slide">
+                    <img src="image copy.png" alt="Imagen 1">
+                    <img src="image.png" alt="Imagen 2">
+                    <img src="image copy 2.png" alt="Imagen 3">
+                </div>
+            </div>
 
             <h3>Únete a Nosotros</h3>
             <button class="buttonc" onclick="window.location.href='login.html'">Login</button>
@@ -202,8 +234,7 @@
         </section>
 
         <section id="formulario-libro">
-          
-           <button class="buttonc" onclick="window.open('formulario.html', '_blank')">Solicita tu libro</button>
+            <button class="buttonc" onclick="window.open('formulario.html', '_blank')">Solicita tu libro</button>
         </section>
 
         <section id="mas-vendidos">
@@ -253,46 +284,61 @@
         </section>
 
         <section id="pedido">
-            <h2><a href="https://wa.me/0000000000" target="_blank">Haz tu pedido por WhatsApp</a></h2>
+            <h2><a href="https://wa.link/5jghmz" target="_blank">Haz tu pedido por WhatsApp</a></h2>
         </section>
     </main>
 
     <footer>
-    <div style="max-width: 1000px; margin: auto; padding: 20px; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px;">
+        <div style="max-width: 1000px; margin: auto; padding: 20px; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px;">
+            <div>
+                <h3>📍 Dirección</h3>
+                <p>Calle 100 #10-20<br>Bogotá, Colombia</p>
+            </div>
 
-        <div>
-            <h3>📍 Dirección</h3>
-            <p>Calle 100 #10-20<br>Bogotá, Colombia</p>
+            <div>
+                <h3>📞 Contacto</h3>
+                <p>Tel: +57 310 430 0567<br>Email: contacto@mundosdepapel.com</p>
+            </div>
+
+            <div>
+                <h3>📱 Redes Sociales</h3>
+                <p>
+                    <a href="https://instagram.com/mundosdepapel_25" target="_blank">Instagram</a><br>
+                    <a href="https://facebook.com/mundosdepapel" target="_blank">Facebook</a><br>
+                    <a href="https://wa.me/573104300567" target="_blank">WhatsApp</a>
+                </p>
+            </div>
+
+            <div>
+                <h3>📄 Legal</h3>
+                <p>
+                    <a href="terminos.html" target="_blank">Términos y Condiciones</a><br>
+                    <a href="privacidad.html" target="_blank">Política de Privacidad</a>
+                </p>
+            </div>
         </div>
 
-        <div>
-            <h3>📞 Contacto</h3>
-            <p>Tel: +57 310 430 0567<br>Email: contacto@mundosdepapel.com</p>
+        <div style="text-align: center; padding-top: 10px; border-top: 1px solid #a47148;">
+            <p>© 2025 Mundos de Papel. Todos los derechos reservados.</p>
         </div>
+    </footer>
 
-        <div>
-            <h3>📱 Redes Sociales</h3>
-            <p>
-                <a href="https://instagram.com/mundosdepapel_25" target="_blank">Instagram</a><br>
-                <a href="https://facebook.com/mundosdepapel" target="_blank">Facebook</a><br>
-                <a href="https://wa.me/573104300567" target="_blank">WhatsApp</a>
-            </p>
-        </div>
+    <script>
+        // JavaScript para el carrusel automático
+        let currentIndex = 0;
+        const slides = document.querySelector('.carrusel-slide');
+        const totalSlides = document.querySelectorAll('.carrusel-slide img').length;
 
-        <div>
-            <h3>📄 Legal</h3>
-            <p>
-                <a href="terminos.html" target="_blank">Términos y Condiciones</a><br>
-                <a href="privacidad.html" target="_blank">Política de Privacidad</a>
-            </p>
-        </div>
+        function moveSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            const offset = -currentIndex * 50; // 50% porque cada imagen ocupa el 50% del ancho
+            slides.style.transform = `translateX(${offset}%)`;
+        }
 
-    </div>
-
-    <div style="text-align: center; padding-top: 10px; border-top: 1px solid #a47148;">
-        <p>© 2025 Mundos de Papel. Todos los derechos reservados.</p>
-    </div>
-</footer>
+        // Cambiar slide cada 3 segundos
+        setInterval(moveSlide, 3000);
+    </script>
 
 </body>
+
 </html>
